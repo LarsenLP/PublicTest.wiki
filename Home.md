@@ -1,4 +1,4 @@
-# Welcome to the PublicTest wiki!
+## Welcome to the PublicTest wiki!
 
 En liste over ting vi skal huske:
 
